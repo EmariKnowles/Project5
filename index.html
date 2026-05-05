@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nonlinear Equations Solver</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Solving Nonlinear Equations</h1>
+    <nav>
+        <a href="#bisection">Bisection</a>
+        <a href="#newton">Newton-Raphson</a>
+        <a href="#secant">Secant</a>
+        <a href="quiz.html">Quiz</a>
+    </nav>
+</header>
+
+<section id="bisection">
+    <h2>Bisection Method</h2>
+    <p>This method finds roots by repeatedly dividing an interval in half.</p>
+    <ol>
+        <li>Choose interval [a, b]</li>
+        <li>Check sign change</li>
+        <li>Find midpoint c = (a + b)/2</li>
+        <li>Repeat until root is found</li>
+    </ol>
+</section>
+
+<section id="newton">
+    <h2>Newton-Raphson Method</h2>
+    <p>This method uses derivatives to find roots quickly.</p>
+    <p>Formula:</p>
+    <h3>xₙ₊₁ = xₙ - f(xₙ)/f'(xₙ)</h3>
+</section>
+
+<section id="secant">
+    <h2>Secant Method</h2>
+    <p>This method approximates the derivative using two points.</p>
+    <p>Formula:</p>
+    <h3>xₙ₊₁ = xₙ - f(xₙ)(xₙ - xₙ₋₁) / (f(xₙ) - f(xₙ₋₁))</h3>
+</section>
+
+<footer>
+    <p>Emari T. Knowles</p>
+</footer>
+
+</body>
+</html>

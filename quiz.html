@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Quiz: Nonlinear Methods</h1>
+    <nav>
+        <a href="index.html">Home</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Question 1</h2>
+    <p>Which method requires a derivative?</p>
+    <button onclick="checkAnswer('newton')">Newton-Raphson</button>
+    <button onclick="checkAnswer('bisection')">Bisection</button>
+    <button onclick="checkAnswer('secant')">Secant</button>
+
+    <h2>Question 2</h2>
+    <p>Which method uses two initial guesses?</p>
+    <button onclick="checkAnswer('secant')">Secant</button>
+    <button onclick="checkAnswer('newton')">Newton-Raphson</button>
+    <button onclick="checkAnswer('bisection')">Bisection</button>
+
+    <p id="result"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
